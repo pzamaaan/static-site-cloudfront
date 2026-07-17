@@ -68,8 +68,3 @@ This will:
 - Upload files to S3
 - Invalidate CloudFront cache for instant updates
 
-## Cost
-
-- S3: Free tier (5GB)
-- CloudFront: ~$0.50-1/month for low traffic
-- Total: Minimal cost for a static portfolio site
